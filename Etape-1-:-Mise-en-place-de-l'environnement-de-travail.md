@@ -10,6 +10,8 @@ Puis clonez le dépôt git :
 
 Ensuite allez dans le répertoire : `cd formation-es6`.
 
+Et sélectionné la branche `step-1-npm` via la commande : `git checkout step-1-npm`
+
 ## Installation de Node et npm
 
 La plupart des projets web s'aident aujourd'hui de [Node.js](https://nodejs.org/) et d'un ensemble de [packages npm](https://www.npmjs.com/) facilitant certaines tâches et permettant d'éviter des erreurs de programmation classiques en Js.
@@ -127,3 +129,61 @@ Créer un fichier `eslintrc.json` à la racine du projet et copier le contenu ci
     }
 }
 ```
+
+
+## gulpfile.js
+
+Il ne nous reste plus qu'à créer un fichier `gulpfile.js` à la racine de notre projet pour définir les tâches que l'on voudra effectuer : 
+```js
+const gulp = require("gulp");
+const eslint = require("gulp-eslint");
+const jasmineBrowser = require("gulp-jasmine-browser");
+const watch = require("gulp-watch");
+
+gulp.task("lint", () => {
+  // ESLint ignores files with "node_modules" paths.
+  // So, it's best to have gulp ignore the directory as well.
+  // Also, Be sure to return the stream from the task;
+  // Otherwise, the task may end before the stream has finished.
+  return (
+    gulp
+      .src(["**/*.js", "!node_modules/**"])
+      // eslint() attaches the lint output to the "eslint" property
+      // of the file object so it can be used by other modules.
+      .pipe(eslint())
+      // eslint.format() outputs the lint results to the console.
+      // Alternatively use eslint.formatEach() (see Docs).
+      .pipe(eslint.format())
+      // To have the process exit with an error code (1) on
+      // lint error, return the stream and pipe to failAfterError last.
+      .pipe(eslint.failAfterError())
+  );
+});
+
+gulp.task("default", ["lint"], () => {
+  // place code for your default task here
+});
+
+gulp.task("jasmine", function() {
+  const filesForTest = ["src/**/*.js", "spec/**/*-spec.js"];
+  return gulp
+    .src(filesForTest)
+    .pipe(watch(filesForTest))
+    .pipe(jasmineBrowser.specRunner())
+    .pipe(jasmineBrowser.server({ port: 8888 }));
+});
+```
+
+## Test
+
+Pour voir si tout fonctionne bien, vous devrez pouvoir faire un : 
+`gulp lint`
+
+Et constater qu'il y a des erreurs
+
+et un : 
+`gulp jasmine`
+
+Lancez votre navigateur à l'adresse : `localhost:8888` et tout devrait être vert.
+
+Vous êtes maintenant prêt pour la deuxième étape !
