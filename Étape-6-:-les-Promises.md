@@ -13,3 +13,6 @@ Cette façon de faire devient un standard et est de plus en plus massivement ado
 Encore une fois, vous trouverez tout ce que vous devez savoir sur les `Promises` dans [ce chapitre](http://exploringjs.com/es6/ch_promises.html).
 
 ## Exercice
+
+Commitez votre travail sur le spread/rest operator et le destructuring et mettez vous sur la branche `step-6-promises`.
+
