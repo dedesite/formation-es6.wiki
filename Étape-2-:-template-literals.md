@@ -5,6 +5,6 @@ Mettez vous sur la branche `step-2-es6-strings`, lancez jasmine et assurez vous 
 Maintenant, lancer eslint avec la commande `gulp lint` et tâchez de faire en sorte que le linter ne renvoi plus d'erreurs tout en maintenant la validité de vos tests.
 
 Petit rappel sur la syntaxe des interpolation de chaîne de caractère en Javascript ES6 : 
-```\` Il faut utiliser le backtick et ${maVar} pour éviter la concaténation```
+`` ` Il faut utiliser le backtick et ${maVar} pour éviter la concaténation` ``
 
 Attention, seul le fichier `src/string.js` doit être modifié, le fichier `spec/string-spec.js` doit rester tel quel.
