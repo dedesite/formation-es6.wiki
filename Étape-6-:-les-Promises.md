@@ -33,3 +33,7 @@ Quelques indices :
 * Toujours dans `getAsyncLanguageCreator` si vous voulez renvoyer une erreur à un moment (par exemple parce que le langage ou le créateur n'est pas trouvé), vous pouvez faire `return Promise.reject("Unknow language")` ou alors lancer une exception qui déclenchera le `catch` de la Promise.
 * Utilisez `Promise.all` pour `getAllData`
 * Veillez bien à ne pas oublier le `return` dans les fonctions, sinon rien ne marchera.
+
+Quand vos tests jasmine (modifiés) passent, c'est que c'est tout bon !
+
+Vous pouvez passer à l'exercice suivant.
