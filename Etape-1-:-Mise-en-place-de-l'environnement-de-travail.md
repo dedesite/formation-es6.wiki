@@ -16,7 +16,7 @@ Et sélectionné la branche `step-1-npm` via la commande : `git checkout step-1-
 
 La plupart des projets web s'aident aujourd'hui de [Node.js](https://nodejs.org/) et d'un ensemble de [packages npm](https://www.npmjs.com/) facilitant certaines tâches et permettant d'éviter des erreurs de programmation classiques en Js.
 
-Si vous ne l'avez pas déjà fait, il est nécessaire d'avoir un environnement Node.js récent (minimum 8) installé sur votre machine.
+Si vous ne l'avez pas déjà fait, il est nécessaire d'avoir un environnement Node.js récent (minimum 6) installé sur votre machine.
 
 Node est directement livré avec npm, le gestionnaire de paquet spécifique au langage.
 
