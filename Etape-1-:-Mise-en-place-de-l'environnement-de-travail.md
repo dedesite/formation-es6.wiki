@@ -52,7 +52,8 @@ Le premier paquet à rajouter est [gulp](https://gulpjs.com/), c'est un gestionn
 Il en existe d'autres (notamment [grunt](https://gruntjs.com/) très connu aussi) mais j'ai choisi gulp car il semble aujourd'hui être l'outil le plus utilisé dans la communauté. Si vous voulez connaître les différences entre les deux outils, je vous conseil la lecture de [cet article](https://medium.com/@preslavrachev/gulp-vs-grunt-why-one-why-the-other-f5d3b398edc4).
 
 Pour l'installer on fera donc : 
-```npm install --save-dev gulp```
+```npm install -g gulp```
+
 
 ### Eslint
 
