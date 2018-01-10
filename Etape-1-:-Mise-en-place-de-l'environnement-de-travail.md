@@ -76,7 +76,9 @@ Installer le paquet `jasmine` en dépendance de développement.
 ### Plugins gulp
 
 Afin d'utiliser `jasmine` et `eslint` avec `gulp` il existe des plugins gulp distribués sous forme de paquets npm.
-Installer les paquets `gulp-eslint gulp-jasmine-browser gulp-watch` (ce dernier servant à faire du "hot reload" de fichier) en dépendance de développement.
+Installer les paquets suivant : 
+
+`gulp-eslint gulp-jasmine-browser gulp-watch` (ce dernier servant à faire du "hot reload" de fichier) en dépendance de développement.
 
 ## eslintrc.json
 
