@@ -37,7 +37,7 @@ Nous allons y remédier en rajouter des outils que nous utiliserons pour le dév
 Pour rajouter une dépendance à votre projet, vous pouvez manuellement modifier le fichier `package.json` en rajoutant un ligne dans `devDependencies` de cette manière : 
 ```json
 "devDependencies": {
-    "gulp": "^3.9.1"
+    "gulp-eslint": "^4.0.0"
   }
 ```
 Note : le `^` dans le numéro de version signifie que vous acceptez les mise à jour mineur du paquet (ex: pour 1.0.1, vous acceptez la version 1.1.0), si vous ne souhaitez accepter que les patchs, utilisez le `~`. Voir [la documentation npm](https://docs.npmjs.com/getting-started/semantic-versioning#semver-for-consumers) pour plus de détails.
@@ -49,9 +49,12 @@ Il est aussi possible d'ajouter automatiquement des dépendances via la commande
 ### Gulp
 
 Le premier paquet à rajouter est [gulp](https://gulpjs.com/), c'est un gestionnaire de tâche qui nous permettra de définir notre workflow.
-Il en existe d'autres (notamment [grunt](https://gruntjs.com/) très connu aussi) mais j'ai choisi gulp car il semble aujourd'hui être l'outil le plus utilisé dans la communauté. Si vous voulez connaître les différences entre les deux outils, je vous conseil la lecture de [cet article](https://medium.com/@preslavrachev/gulp-vs-grunt-why-one-why-the-other-f5d3b398edc4).
+Il en existe d'autres (notamment [grunt](https://gruntjs.com/) très connu aussi) mais j'ai choisi gulp car il semble aujourd'hui être l'outil le plus utilisé dans la communauté.
 
-Pour l'installer on fera donc : 
+Si vous voulez connaître les différences entre les deux outils, je vous conseil la lecture de [cet article](https://medium.com/@preslavrachev/gulp-vs-grunt-why-one-why-the-other-f5d3b398edc4).
+
+Vu que c'est un outil que l'on souhaite utiliser en ligne de commande, on va l'installer de manière globale via la commande suivante :
+
 ```npm install -g gulp```
 
 
