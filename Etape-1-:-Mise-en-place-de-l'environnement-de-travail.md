@@ -80,12 +80,12 @@ Installer les paquets suivant :
 
 `gulp-eslint gulp-jasmine-browser gulp-watch` (ce dernier servant à faire du "hot reload" de fichier) en dépendance de développement.
 
-## eslintrc.json
+## .eslintrc.json
 
 Eslint se configure via un fichier json dans lequel on précise quelles sont les règles que l'on souhaite respecter dans notre code.
 Nous allons pour ce cours activer uniquement les règles spécifiques à ES6, mais vous pouvez [en rajouter d'autres](https://eslint.org/docs/rules/) si vous le souhaitez.
 
-Créer un fichier `eslintrc.json` à la racine du projet et copier le contenu ci-dessous (j'ai laissé les commentaires non compatibles json dans un but pédagogique) : 
+Créer un fichier `.eslintrc.json` à la racine du projet et copier le contenu ci-dessous (j'ai laissé les commentaires non compatibles json dans un but pédagogique) : 
 ```json
 {
     "env": {
