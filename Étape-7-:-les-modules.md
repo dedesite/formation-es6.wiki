@@ -44,4 +44,25 @@ gulp.task("jasmine", function() {
 });
 ```
 
+Relancer `gulp jasmine` vous utiliser maintenant les fichiers présents dans `dist` pour les tests.
 
+### Revoir tout en modules ES6
+
+En utilisant le mot clé `export`, modifié l'ensemble des fichiers dans `src` pour qu'ils soient transformés en modules ES6.
+
+exemple : 
+```js
+export function getMax(...args) {
+  // ...
+}
+```
+
+Aussi, en utilisant le mot clé `import`, modifier l'ensemble des fichiers dans `spec` pour qu'ils utilisent nos nouveaux modules.
+
+exemple : 
+
+```js
+import * as arr from "../src/array";
+```
+
+Assurez-vous que les tests passent toujours.
