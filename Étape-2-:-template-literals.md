@@ -1,5 +1,12 @@
 ## Les template literals
 
+Commiter votre travail de la branche `step-1-npm` via : 
+```
+git add .
+git commit -m "exo step-1"
+```
+
+
 Mettez vous sur la branche `step-2-es6-strings`, lancez jasmine et assurez vous que tous les tests passent.
 
 Maintenant, lancer eslint avec la commande `gulp lint` et tâchez de faire en sorte que le linter ne renvoi plus d'erreurs tout en maintenant la validité de vos tests.
