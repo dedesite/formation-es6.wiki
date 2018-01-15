@@ -8,6 +8,8 @@ Commiter votre travail sur les classes et mettez vous sur la branche `step-4-arr
 
 Assurez-vous que les tests jasmine passent puis modifiez le fichier `src/array.js` en remplacant les boucles `for` par des appels de fonctions de la classe `Array`. Voici [la documentation de l'API Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array) si vous avez besoin d'aide.
 
+[Cette documentation](http://exploringjs.com/es6/ch_core-features.html#sec_new-array-methods-core-feature) pourra vous être utile.
+
 Faites en sorte que le linter passe sans problème et que les tests aussi.
 
 Comme pour les exercices précédent, vous ne devez toucher qu'au fichier `src/array.js` et pas au fichier `spec/array-spec.js`.
