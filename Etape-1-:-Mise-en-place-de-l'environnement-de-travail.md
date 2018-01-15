@@ -57,6 +57,13 @@ Vu que c'est un outil que l'on souhaite utiliser en ligne de commande, on va l'i
 
 ```npm install -g gulp```
 
+Relancer votre terminal puis faites : 
+
+```gulp -v```
+
+Si `gulp` n'est pas trouvé, faites un : 
+
+```npm link gulp```
 
 ### Eslint
 
