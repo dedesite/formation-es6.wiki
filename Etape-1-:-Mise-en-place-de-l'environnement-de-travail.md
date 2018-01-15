@@ -66,6 +66,8 @@ Je dis que c'est un outil indispensable car il joue parfois le rôle d'un compil
 
 Installer donc le paquet `eslint` en dépendance de développement.
 
+```npm install --save-dev eslint```
+
 ### Jasmine
 
 [Jasmine](https://jasmine.github.io) est une librairie de test unitaire dite "Behaviour driven", c'est à dire que son API est proche d'un langage humain afin de rendre les tests le plus lisible possible.
@@ -76,12 +78,16 @@ Nous allons l'utiliser pour la plupart de nos exercices.
 
 Installer le paquet `jasmine` en dépendance de développement.
 
+```npm install --save-dev jasmine```
+
 ### Plugins gulp
 
 Afin d'utiliser `jasmine` et `eslint` avec `gulp` il existe des plugins gulp distribués sous forme de paquets npm.
 Installer les paquets suivant : 
 
 `gulp-eslint gulp-jasmine-browser gulp-watch` (ce dernier servant à faire du "hot reload" de fichier) en dépendance de développement.
+
+```npm install --save-dev gulp-eslint gulp-jasmine-browser gulp-watch```
 
 ## .eslintrc.json
 
