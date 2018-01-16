@@ -77,3 +77,40 @@ find(...);
 ```
 
 Assurez-vous que les tests passent toujours.
+
+## Lancer `jasmine` en ligne de commande
+
+Pour l'instant on utilise jasmine dans le navigateur, mais il est aussi possible de lancer les tests en lignes de commande.
+
+Ajoutons pour cela le module `gulp-jasmine` : 
+
+`npm install --save-dev gulp-jasmine`
+
+Puis on va créer une tache gulp spécifique à rajouter à votre `gulpfile.js` : 
+
+```js
+// a mettre avec tous les autres require
+const jasmine = require("gulp-jasmine");
+//...
+gulp.task("test", function() {
+  const filesForTest = ["src/**/*.js", "spec/**/*-spec.js"];
+  return gulp
+    .src(filesForTest)
+    .pipe(
+      webpack({
+        output: {
+          filename: "formation-es6.js"
+        }
+      })
+    )
+    .pipe(gulp.dest("dist"))
+    .pipe(jasmine());
+});
+```
+
+Tapper maintenant : 
+`gulp test`
+
+C'est beau non ?
+
+A vous de voir si vous préférez la version web ou en ligne de commande.
