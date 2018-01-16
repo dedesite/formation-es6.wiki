@@ -114,3 +114,35 @@ Tapper maintenant :
 C'est beau non ?
 
 A vous de voir si vous préférez la version web ou en ligne de commande.
+
+## Tout minifier
+
+Pour minifier votre code, on utilise `UglifyJs`.
+
+Installer le paquet suivant : 
+`npm install --save-dev uglifyjs-webpack-plugin`
+
+Puis modifier encore votre fichier `gulpfile.js` : 
+
+```js
+// a mettre avec tous les autres require
+const UglifyJsPlugin = require("uglifyjs-webpack-plugin");
+//..
+gulp.task("minify", function() {
+  const filesForTest = ["src/**/*.js", "spec/**/*-spec.js"];
+  return gulp
+    .src(filesForTest)
+    .pipe(
+      webpack({
+        output: {
+          filename: "formation-es6.min.js"
+        },
+        plugins: [new UglifyJsPlugin()]
+      })
+    )
+    .pipe(gulp.dest("dist"));
+});
+```
+
+Vous pouvez maintenant minifier en tappant : 
+`gulp minify`
