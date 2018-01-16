@@ -59,6 +59,8 @@ export function getMax(...args) {
 
 Aussi, en utilisant le mot clé `import`, modifier l'ensemble des fichiers dans `spec` pour qu'ils utilisent nos nouveaux modules.
 
+Attention à bien mettre les `import` au début de votre fichier.
+
 exemple : 
 
 ```js
