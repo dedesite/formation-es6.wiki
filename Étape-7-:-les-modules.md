@@ -63,10 +63,15 @@ exemple :
 
 ```js
 import * as arr from "../src/array";
-
 // ...
-
 arr.find(...);
+```
+ou : 
+
+```js
+import { find } from "../src/array";
+// ...
+find(...);
 ```
 
 Assurez-vous que les tests passent toujours.
