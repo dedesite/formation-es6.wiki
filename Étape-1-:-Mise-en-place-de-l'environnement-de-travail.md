@@ -198,7 +198,7 @@ gulp.task("jasmine", function() {
 Pour voir si tout fonctionne bien, vous devrez pouvoir faire un : 
 `gulp lint`
 
-Et constater qu'il y a des erreurs
+Et constater qu'il y a des warnings.
 
 et un : 
 `gulp jasmine`
