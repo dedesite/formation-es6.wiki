@@ -179,9 +179,6 @@ gulp.task("lint", () => {
   );
 });
 
-gulp.series('del', function() { 
-    // default task code here
-}));
 gulp.task("default", gulp.series("lint", () => { 
     // default task code here
 }));
