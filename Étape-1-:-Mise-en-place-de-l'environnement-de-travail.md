@@ -179,9 +179,12 @@ gulp.task("lint", () => {
   );
 });
 
-gulp.task("default", ["lint"], () => {
-  // place code for your default task here
-});
+gulp.series('del', function() { 
+    // default task code here
+}));
+gulp.task("default", gulp.series("lint", () => { 
+    // default task code here
+}));
 
 gulp.task("jasmine", function() {
   const filesForTest = ["src/**/*.js", "spec/**/*-spec.js"];
